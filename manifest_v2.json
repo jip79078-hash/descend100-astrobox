@@ -3,7 +3,7 @@
     "id": "com.jpf.wrist.descend100",
     "restype": "quick_app",
     "name": "下100层",
-    "description": "倾斜手腕或触控左右移动的竖井速降小游戏。在普通、移动、易碎、传送和弹簧跳板之间寻找落脚点，躲开尖刺与不断逼近的天花板。无限下降，100 层之后继续挑战，每 25 层有里程碑提示。支持暂停、重开、本地最高层数和游玩次数记录。免费、离线可玩，无广告、无内购。\n\n0.9.4 更新：\n• 新增弹簧跳板，踩上后会向上弹起；留意天花板并及时移动。\n• 优化场景滚动和屏幕外平台计算，降低游玩过程中的部分负载。\n• 全部已支持机型同步更新；REDMI Watch 5/6 使用触控操控。\n\n验证范围：0.9.4 已在小米手环 9 Pro 实机试玩；其他机型使用对应尺寸的 Vela 通用模拟器验证，实际兼容性、倾斜方向、帧率和耗电仍欢迎反馈。保留原包名、签名和存档格式。",
+    "description": "倾斜手腕或触控左右移动的竖井速降小游戏。在普通、移动、易碎、传送和弹簧跳板之间寻找落脚点，躲开尖刺与不断逼近的天花板。无限下降，100 层之后继续挑战，每 25 层有里程碑提示。支持暂停、重开、本地最高层数和游玩次数记录。免费、离线可玩，无广告、无内购。\n\n0.9.7 更新：修复快速轻点左右时偶尔没有反应的问题，并减少触控模式的画面绘制开销。所有已支持机型同步更新。小米手环 9 Pro 已实机试玩，其余布局通过对应尺寸的 Vela 模拟器验证。\n\n0.9.4 更新：\n• 新增弹簧跳板，踩上后会向上弹起；留意天花板并及时移动。\n• 优化场景滚动和屏幕外平台计算，降低游玩过程中的部分负载。\n• 全部已支持机型同步更新；REDMI Watch 5/6 使用触控操控。\n\n验证范围：0.9.4 已在小米手环 9 Pro 实机试玩；其他机型使用对应尺寸的 Vela 通用模拟器验证，实际兼容性、倾斜方向、帧率和耗电仍欢迎反馈。保留原包名、签名和存档格式。",
     "preview": [
       "media/preview-home.png",
       "media/preview-pause.png",
@@ -27,9 +27,9 @@
   "links": [],
   "downloads": {
     "xmb9p": {
-      "version": "0.9.6",
-      "file_name": "downloads/ns100-band9pro-0.9.6.rpk",
-      "versionCode": 25,
+      "version": "0.9.7",
+      "file_name": "downloads/ns100-band9pro-0.9.7.rpk",
+      "versionCode": 26,
       "updatelogs": [
         {
           "version": "0.9.6",
@@ -58,9 +58,9 @@
       ]
     },
     "xmb10": {
-      "version": "0.9.6",
-      "file_name": "downloads/ns100-band10-11-0.9.6.rpk",
-      "versionCode": 25,
+      "version": "0.9.7",
+      "file_name": "downloads/ns100-band10-11-0.9.7.rpk",
+      "versionCode": 26,
       "updatelogs": [
         {
           "version": "0.9.6",
@@ -85,9 +85,9 @@
       ]
     },
     "xmb10nfc": {
-      "version": "0.9.6",
-      "file_name": "downloads/ns100-band10-11-0.9.6.rpk",
-      "versionCode": 25,
+      "version": "0.9.7",
+      "file_name": "downloads/ns100-band10-11-0.9.7.rpk",
+      "versionCode": 26,
       "updatelogs": [
         {
           "version": "0.9.6",
@@ -112,9 +112,9 @@
       ]
     },
     "xmb11": {
-      "version": "0.9.6",
-      "file_name": "downloads/ns100-band10-11-0.9.6.rpk",
-      "versionCode": 25,
+      "version": "0.9.7",
+      "file_name": "downloads/ns100-band10-11-0.9.7.rpk",
+      "versionCode": 26,
       "updatelogs": [
         {
           "version": "0.9.6",
@@ -139,9 +139,9 @@
       ]
     },
     "xmb11nfc": {
-      "version": "0.9.6",
-      "file_name": "downloads/ns100-band10-11-0.9.6.rpk",
-      "versionCode": 25,
+      "version": "0.9.7",
+      "file_name": "downloads/ns100-band10-11-0.9.7.rpk",
+      "versionCode": 26,
       "updatelogs": [
         {
           "version": "0.9.6",
@@ -166,9 +166,9 @@
       ]
     },
     "xmb10p": {
-      "version": "0.9.6",
-      "file_name": "downloads/ns100-band10pro-0.9.6.rpk",
-      "versionCode": 25,
+      "version": "0.9.7",
+      "file_name": "downloads/ns100-band10pro-0.9.7.rpk",
+      "versionCode": 26,
       "updatelogs": [
         {
           "version": "0.9.6",
@@ -189,9 +189,9 @@
       ]
     },
     "xmb9": {
-      "version": "0.9.6",
-      "file_name": "downloads/ns100-band9-0.9.6.rpk",
-      "versionCode": 25,
+      "version": "0.9.7",
+      "file_name": "downloads/ns100-band9-0.9.7.rpk",
+      "versionCode": 26,
       "updatelogs": [
         {
           "version": "0.9.6",
@@ -220,9 +220,9 @@
       ]
     },
     "xmrw5": {
-      "version": "0.9.6",
-      "file_name": "downloads/ns100-redmi-watch5-6-0.9.6.rpk",
-      "versionCode": 25,
+      "version": "0.9.7",
+      "file_name": "downloads/ns100-redmi-watch5-6-0.9.7.rpk",
+      "versionCode": 26,
       "updatelogs": [
         {
           "version": "0.9.6",
@@ -239,9 +239,9 @@
       ]
     },
     "xmrw6": {
-      "version": "0.9.6",
-      "file_name": "downloads/ns100-redmi-watch5-6-0.9.6.rpk",
-      "versionCode": 25,
+      "version": "0.9.7",
+      "file_name": "downloads/ns100-redmi-watch5-6-0.9.7.rpk",
+      "versionCode": 26,
       "updatelogs": [
         {
           "version": "0.9.6",
@@ -258,9 +258,9 @@
       ]
     },
     "xmws5": {
-      "version": "0.9.6",
-      "file_name": "downloads/ns100-watch-s5-0.9.6.rpk",
-      "versionCode": 25,
+      "version": "0.9.7",
+      "file_name": "downloads/ns100-watch-s5-0.9.7.rpk",
+      "versionCode": 26,
       "updatelogs": [
         {
           "version": "0.9.6",
